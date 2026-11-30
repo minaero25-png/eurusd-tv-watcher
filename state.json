@@ -11,13 +11,13 @@
     },
     "H1": {
       "summary_reco": "SELL",
-      "summary_buy": 2,
+      "summary_buy": 3,
       "summary_sell": 15,
-      "summary_neutral": 9,
+      "summary_neutral": 8,
       "osc_reco": "NEUTRAL",
       "ma_reco": "STRONG_SELL",
       "close": 1.0932
     }
   },
-  "last_check_utc": "2026-11-30T00:00:40.657091+00:00"
+  "last_check_utc": "2026-11-30T00:15:24.711762+00:00"
 }
