@@ -3,21 +3,21 @@
     "M30": {
       "summary_reco": "NEUTRAL",
       "summary_buy": 9,
-      "summary_sell": 8,
-      "summary_neutral": 9,
+      "summary_sell": 10,
+      "summary_neutral": 7,
       "osc_reco": "NEUTRAL",
       "ma_reco": "NEUTRAL",
-      "close": 1.08944
+      "close": 1.08942
     },
     "H1": {
-      "summary_reco": "SELL",
+      "summary_reco": "NEUTRAL",
       "summary_buy": 7,
-      "summary_sell": 10,
-      "summary_neutral": 9,
+      "summary_sell": 9,
+      "summary_neutral": 10,
       "osc_reco": "NEUTRAL",
       "ma_reco": "SELL",
-      "close": 1.08944
+      "close": 1.08942
     }
   },
-  "last_check_utc": "2026-12-01T03:15:24.349158+00:00"
+  "last_check_utc": "2026-12-01T03:30:36.947971+00:00"
 }
