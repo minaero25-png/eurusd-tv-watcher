@@ -7,7 +7,7 @@
       "summary_neutral": 8,
       "osc_reco": "SELL",
       "ma_reco": "BUY",
-      "close": 1.08284
+      "close": 1.08285
     },
     "H1": {
       "summary_reco": "NEUTRAL",
@@ -16,8 +16,8 @@
       "summary_neutral": 8,
       "osc_reco": "SELL",
       "ma_reco": "BUY",
-      "close": 1.08284
+      "close": 1.08285
     }
   },
-  "last_check_utc": "2026-12-11T09:30:31.188945+00:00"
+  "last_check_utc": "2026-12-11T09:45:26.311247+00:00"
 }
