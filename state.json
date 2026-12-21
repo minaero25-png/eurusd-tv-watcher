@@ -2,22 +2,22 @@
   "signals": {
     "M30": {
       "summary_reco": "BUY",
-      "summary_buy": 12,
-      "summary_sell": 4,
+      "summary_buy": 13,
+      "summary_sell": 3,
       "summary_neutral": 10,
       "osc_reco": "NEUTRAL",
       "ma_reco": "STRONG_BUY",
-      "close": 1.07037
+      "close": 1.07043
     },
     "H1": {
       "summary_reco": "BUY",
-      "summary_buy": 13,
-      "summary_sell": 4,
+      "summary_buy": 14,
+      "summary_sell": 3,
       "summary_neutral": 9,
       "osc_reco": "BUY",
-      "ma_reco": "BUY",
-      "close": 1.07037
+      "ma_reco": "STRONG_BUY",
+      "close": 1.07043
     }
   },
-  "last_check_utc": "2026-12-21T23:15:31.694336+00:00"
+  "last_check_utc": "2026-12-21T23:30:34.688478+00:00"
 }
