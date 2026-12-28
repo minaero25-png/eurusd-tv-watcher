@@ -3,8 +3,8 @@
     "M30": {
       "summary_reco": "SELL",
       "summary_buy": 3,
-      "summary_sell": 14,
-      "summary_neutral": 9,
+      "summary_sell": 15,
+      "summary_neutral": 8,
       "osc_reco": "NEUTRAL",
       "ma_reco": "STRONG_SELL",
       "close": 1.06663
@@ -19,5 +19,5 @@
       "close": 1.06663
     }
   },
-  "last_check_utc": "2026-12-28T18:15:52.955278+00:00"
+  "last_check_utc": "2026-12-28T18:30:41.698205+00:00"
 }
